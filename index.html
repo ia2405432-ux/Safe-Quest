@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#edf4ff" />
+    <title>Safe Quest - رحلتك الآمنة على الإنترنت</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="login-screen" id="login-screen" aria-label="تسجيل الدخول">
+      <div class="login-card">
+        <img class="login-logo" src="Safe Quest_ Kids’ Online Safety.png" alt="Safe Quest — Learn, Protect, Stay Safe" />
+        <p class="eyebrow small" data-i18n="loginWelcome">مرحبًا بك في رحلتك</p>
+        <h1 data-i18n="loginTitle">سجّل دخولك</h1>
+        <p class="login-description" data-i18n="loginDescription">اكتب اسمك للبدء في رحلة أمان الإنترنت.</p>
+        <form id="login-form" novalidate>
+          <label for="login-name" data-i18n="loginName">الاسم</label>
+          <input id="login-name" name="name" type="text" autocomplete="name" placeholder="اكتب اسمك هنا" data-i18n-placeholder="loginPlaceholder" />
+          <p class="login-error" id="login-error" role="alert"></p>
+          <button class="primary-button login-button" type="submit">
+            <span data-i18n="loginButton">دخول</span>
+            <span class="button-arrow">→</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <div class="cloud cloud-one"></div>
+    <div class="cloud cloud-two"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Safe Quest">
+        <img class="brand-logo" src="Safe Quest_ Kids’ Online Safety.png" alt="" />
+        <span dir="ltr">Safe Quest</span>
+      </a>
+
+      <nav class="main-nav" aria-label="التنقل الرئيسي" id="main-nav">
+        <a class="active" href="#journey" data-i18n="navJourney">رحلتي</a>
+        <a href="#explore" data-i18n="navExplore">استكشف</a>
+        <a href="#help" data-i18n="navHelp">مساعدة</a>
+      </nav>
+
+      <div class="preferences" aria-label="الإعدادات">
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch to English">
+          <span id="language-label">EN</span>
+        </button>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="الوضع الليلي" title="الوضع الليلي">
+          <span id="theme-icon">☾</span>
+        </button>
+      </div>
+
+      <div class="profile" aria-label="ملف المستخدم">
+        <div class="profile-copy">
+          <strong id="profile-name">شجاع صغير</strong>
+          <span><b id="stars-count">0</b> <span id="stars-label">نجوم</span></span>
+        </div>
+        <button class="avatar" type="button" id="profile-avatar" aria-label="تسجيل الخروج" title="تسجيل الخروج">🦁</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="journey">
+        <div class="hero-copy">
+          <p class="eyebrow"><span>⭐</span><span data-i18n="adventureToday">مغامرة اليوم</span></p>
+          <h1 data-i18n-html="heroTitle">رحلة آمنة في عالم <span>الإنترنت</span></h1>
+          <p class="hero-description" data-i18n="heroDescription">تعلم كيف تحمي نفسك وتتخذ القرار الصحيح في مواقف أمان الإنترنت المختلفة.</p>
+          <button class="primary-button" id="continue-button" type="button">
+            <span id="continue-label">ابدأ رحلتي</span>
+            <span class="button-arrow">→</span>
+          </button>
+        </div>
+
+        <div class="hero-art">
+          <img class="hero-logo" src="Safe Quest_ Kids’ Online Safety.png" alt="Safe Quest: Learn, Protect, Stay Safe" />
+        </div>
+      </section>
+
+      <section class="journey-section" id="explore">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow small" data-i18n="mapEyebrow">خريطة المغامرة</p>
+            <h2 data-i18n="mapTitle">خمس مراحل للفهم والأمان</h2>
+          </div>
+          <div class="progress-summary">
+            <span data-i18n="yourProgress">إنجازك</span>
+            <strong id="progress-percent">0%</strong>
+          </div>
+        </div>
+
+        <div class="progress-track" aria-label="نسبة التقدم">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div class="stage-grid" id="stage-grid"></div>
+      </section>
+
+      <section class="safe-tip" id="help">
+        <div class="tip-icon">💡</div>
+        <div>
+          <strong data-i18n="tipTitle">تذكّر دائمًا</strong>
+          <p data-i18n="tipText">إذا شعرت بالخوف أو الحيرة، توقف وأخبر شخصًا تثق به.</p>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="lesson-dialog" id="lesson-dialog">
+      <div class="dialog-shell">
+        <button class="close-dialog" type="button" aria-label="إغلاق">×</button>
+        <div id="lesson-content"></div>
+      </div>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
